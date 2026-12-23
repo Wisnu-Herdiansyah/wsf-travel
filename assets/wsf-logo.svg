@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 320" width="100%" height="100%">
+  <defs>
+    <!-- Shadow effect for WSF text -->
+    <filter id="wsf-drop-shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="3" stdDeviation="1" flood-color="#880000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <g id="logo-mark">
+    <!-- Globe Grid Lines -->
+    <g stroke="#D4AF37" stroke-width="2" fill="none" opacity="0.75">
+      <circle cx="125" cy="135" r="48" />
+      <ellipse cx="125" cy="135" rx="48" ry="18" />
+      <ellipse cx="125" cy="135" rx="20" ry="48" />
+    </g>
+
+    <!-- Orbit Rings -->
+    <g stroke="#D4AF37" fill="none">
+      <ellipse cx="135" cy="130" rx="72" ry="26" stroke-width="4" transform="rotate(-28 135 130)" />
+      <ellipse cx="130" cy="135" rx="78" ry="18" stroke-width="2.5" transform="rotate(-50 130 135)" />
+    </g>
+
+    <!-- Airplane Icon -->
+    <g transform="translate(205, 80) rotate(35) scale(0.75)">
+      <path d="M 0,-30 L 7,-5 L 32,8 L 32,16 L 7,8 L 5,26 L 12,32 L 12,38 L 0,34 L -12,38 L -12,32 L -5,26 L -7,8 L -32,16 L -32,8 L -7,-5 Z" fill="#D4AF37" stroke="#B8860B" stroke-width="1" />
+    </g>
+
+    <!-- WSF Main Text -->
+    <text x="175" y="175" font-family="'Arial Black', 'Impact', sans-serif" font-size="120" font-weight="900" fill="#DC2626" letter-spacing="-1" filter="url(#wsf-drop-shadow)">WSF</text>
+
+    <!-- Subtitle: TRAVEL & TOURS -->
+    <text x="345" y="222" font-family="'Arial', 'Helvetica', sans-serif" font-size="28" font-weight="900" fill="#1F2937" text-anchor="middle" letter-spacing="3.5">TRAVEL &amp; TOURS</text>
+
+    <!-- Subtitle: KPL Number -->
+    <text x="345" y="252" font-family="'Arial', 'Helvetica', sans-serif" font-size="18" font-weight="700" fill="#1F2937" text-anchor="middle" letter-spacing="4">KPL6152</text>
+  </g>
+</svg>
