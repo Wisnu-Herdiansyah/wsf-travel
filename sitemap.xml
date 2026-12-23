@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://wsf-travel.vercel.app/</loc>
-    <xhtml:link rel="alternate" hreflang="id" href="https://wsf-travel.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://wsf-travel.vercel.app/ms/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wsf-travel.vercel.app/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wsf-travel.vercel.app/en/"/>
+    <loc>https://wsf-travel.netlify.app/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://wsf-travel.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://wsf-travel.netlify.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wsf-travel.netlify.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wsf-travel.netlify.app/en/"/>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://wsf-travel.vercel.app/ms/</loc>
-    <xhtml:link rel="alternate" hreflang="id" href="https://wsf-travel.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://wsf-travel.vercel.app/ms/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wsf-travel.vercel.app/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wsf-travel.vercel.app/en/"/>
+    <loc>https://wsf-travel.netlify.app/ms/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://wsf-travel.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://wsf-travel.netlify.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wsf-travel.netlify.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wsf-travel.netlify.app/en/"/>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://wsf-travel.vercel.app/en/</loc>
-    <xhtml:link rel="alternate" hreflang="id" href="https://wsf-travel.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://wsf-travel.vercel.app/ms/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wsf-travel.vercel.app/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://wsf-travel.vercel.app/en/"/>
+    <loc>https://wsf-travel.netlify.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://wsf-travel.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://wsf-travel.netlify.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wsf-travel.netlify.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wsf-travel.netlify.app/en/"/>
     <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
